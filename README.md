@@ -290,8 +290,5 @@ python3 sniffer_gui.py --help
 
 ## 16. License and Responsible-Use Disclaimer
 
-### License
-This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for full terms and original copyright attribution (`Copyright (c) 2025 Sai Phaneendra Kumar`).
-
 ### Responsible-Use Disclaimer
 **Authorized Network Monitoring Only:** This tool is intended strictly for educational use, network troubleshooting, and authorized security/operations diagnostics. Capture network traffic **only** on systems and networks you own or for which you have explicit, written authorization. Unauthorized packet sniffing may violate organizational policies and applicable laws.
